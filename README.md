@@ -2,7 +2,7 @@
 
 Use one Firefox toolbar button to open compatible extensions based on the current website. Set your own domain rules and priorities.
 
-[Install from Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/менеджер-иконок-аддонов/) · Desktop Firefox 149+
+[Install from Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/менеджер-иконок-аддонов/) · Desktop Firefox 149+ · [Report an issue](https://github.com/tiktokaccauntsamurai-glitch/Add-on-Icon-Manager/issues)
 
 ## Table of contents
 

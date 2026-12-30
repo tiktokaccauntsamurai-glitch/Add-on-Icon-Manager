@@ -26,6 +26,8 @@ The manager reads the active tab address to match HTTP and HTTPS domains. Rules 
 
 The target extension must support the manager's popup command. The built-in ChatGPT and Claude rules use IDs from companion builds. Check the ID in about:support before using a preset. If you see an exclamation mark, hover over the button for the reason. The settings interface is in Russian.
 
+[Project documentation on GitHub](https://github.com/tiktokaccauntsamurai-glitch/Add-on-Icon-Manager)
+
 ## Reviewer notes
 
 This extension maps HTTP(S) domains to installed WebExtensions using editable rules. It updates the toolbar icon and tooltip by the active tab and lets the user choose among matching rules through the toolbar context menu. The manager itself uses no services or accounts.
